@@ -10,13 +10,33 @@
 
 default name = "hi"
 default sysname = get_device_username()
+default pronouns = "they"
 
 define cur = Character('cursor')
 
 label start:
 
-    # name test, not doing more today
+    # "umm.. can you hear me?"
+    # "can you- okay, okay. i see..."
+    # "first of all, i need to know your name. i should call you something, after all."
 
-    cur "hey there, [sysname]..."
+    # [TODO] name pick
+
+    # "so, [name]... i see..."
+    # "thought it would be [sysname]... haha..."
+    # "..."
+    # "what about pronouns though?"
+
+    # [TODO] pronouns pick
+
+    # "[pronouns], amazing. moving next, without any more personal questions."
+    # "..."
+    # "i'm sure you're aware of... sensitive content coming next, don't you?"
+    # "but again, i should say it again. before you go any further."
+    # "be prepared to see le le le i don't know what's next yet"
+    # "hmm..."
+    # "that seems to be all i wanted to say. enjoy yourself, i guess."
+
+    #################################################################################
 
     return
