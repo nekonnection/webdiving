@@ -8,13 +8,19 @@
                 return name.strip()
         return "hi"
 
+##########^^^^^^^^^^^ sysname import ^^^^^^^^^^^###############
+
+# defaults / variables
 default name = "hi"
 default sysname = get_device_username()
 default pronouns = "they"
 
+# characters
 define cur = Character('cursor')
 
 label start:
+
+    # intro
 
     # "umm.. can you hear me?"
     # "can you- okay, okay. i see..."
