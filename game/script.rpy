@@ -15,13 +15,12 @@ default name = "hi"
 default sysname = get_device_username()
 default pronouns = "they"
 
-# [REVIEW] gradients
-define rainbow_gradient = "{shader=gradient.linear}{u_gradient_colors=#FF5555,#FFAA55,#FFFF55,#55FF55,#55FFFF,#AA55FF}{u_gradient_angle=0.0}"
-
 # [REVIEW] characters
 define cur = Character("cursor", 
-    who_prefix=rainbow_gradient, 
-    who_suffix="{/shader}"
+    who_textshader="rainbow_gradient",
+    who_color="#fff",
+    image="cursor",
+    voice_tag="cursor"
 )
 
 label start:
