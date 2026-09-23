@@ -6,17 +6,23 @@
             name = os.environ.get(env_var)
             if name:
                 return name.strip()
-        return "hi"
+        return "hi" # [REVIEW]
 
 ##########^^^^^^^^^^^ sysname import ^^^^^^^^^^^###############
 
-# defaults / variables
+# [REVIEW] defaults / variables
 default name = "hi"
 default sysname = get_device_username()
 default pronouns = "they"
 
-# characters
-define cur = Character('cursor')
+# [REVIEW] gradients
+define rainbow_gradient = "{shader=gradient.linear}{u_gradient_colors=#FF5555,#FFAA55,#FFFF55,#55FF55,#55FFFF,#AA55FF}{u_gradient_angle=0.0}"
+
+# [REVIEW] characters
+define cur = Character("cursor", 
+    who_prefix=rainbow_gradient, 
+    who_suffix="{/shader}"
+)
 
 label start:
 
