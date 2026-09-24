@@ -13,4 +13,3 @@ init python:
 # [REVIEW] defaults / variables
 default name = "hi"
 default sysname = get_device_username()
-default pronouns = "they"

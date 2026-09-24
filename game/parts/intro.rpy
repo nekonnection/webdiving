@@ -4,18 +4,22 @@ label intro:
     cur "can you- okay, okay. i see..."
     cur "first of all, i need to know your name. i should call you something, after all."
 
-    # [TODO] name pick
-
-    # [TODO] add name check (if they're the same)
+    $ name = renpy.input("who are you?", default="hi")
 
     cur "so, [name]... i see..."
-    cur "thought it would be [sysname]... haha..." # "yeah, i thought so..."
+
+    if name.lower() == sysname.lower():
+        cur "yeah, i thought so..."
+    else:
+        cur "thought it would be [sysname]... haha..."
+    
     cur "..."
     cur "what about pronouns though?"
 
-    # [TODO] pronouns pick
+    jump pronouns_menu
+    label intro_pastprns:
 
-    cur "[pronouns], amazing. moving next, without any more personal questions."
+    cur "[they] / [them], amazing. moving next, without any more personal questions."
     cur "..."
     cur "i'm sure you're aware of... sensitive content coming next, don't you?"
     cur "but again, i should say it again. before you go any further."
