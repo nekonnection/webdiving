@@ -4,3 +4,17 @@ define cur = Character("cursor",
     image="cursor",
     voice_tag="cursor"
 )
+
+define despa = Character("despair",
+    who_textshader="despaired_gradient",
+    who_color="#fff",
+    image="despair",
+    voice_tag="despair"
+)
+
+define nik = Character("nikku",
+    who_textshader="meat_gradient",
+    who_color="#fff",
+    image="nikku",
+    voice_tag="nikku"
+)

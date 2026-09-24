@@ -1,5 +1,3 @@
-## cursor's name gradient
-
 init python:
     renpy.register_textshader(
         "rainbow_gradient",
@@ -23,9 +21,7 @@ init python:
             vec4 c7 = vec4(0.608, 0.263, 0.345, 1.0); // #9B4358
 
             float speed = u_time * 0.5; 
-            
             float factor = fract(v_uv.x - speed);
-
             vec4 color;
             float step_val = 1.0 / 7.0;
 
@@ -44,7 +40,96 @@ init python:
             } else {
                 color = mix(c6, c7, (factor - step_val * 6.0) / step_val);
             }
+            gl_FragColor *= color;
+        """
+    )
 
+    renpy.register_textshader(
+        "meat_gradient",
+        variables="""
+            uniform float u_time;
+            uniform vec2 u_model_size;
+            varying vec2 v_uv;
+            attribute vec4 a_position;
+        """,
+        vertex_300="""
+            v_uv = a_position.xy / u_model_size.xy;
+        """,
+        fragment_300="""
+            vec4 c0 = vec4(0.451, 0.592, 0.624, 1.0); // #73979f
+            vec4 c1 = vec4(0.714, 0.376, 0.373, 1.0); // #b6605f
+            vec4 c2 = vec4(0.451, 0.592, 0.624, 1.0);
+            vec4 c3 = vec4(0.714, 0.376, 0.373, 1.0);
+            vec4 c4 = vec4(0.451, 0.592, 0.624, 1.0);
+            vec4 c5 = vec4(0.714, 0.376, 0.373, 1.0);
+            vec4 c6 = vec4(0.451, 0.592, 0.624, 1.0);
+            vec4 c7 = vec4(0.714, 0.376, 0.373, 1.0);
+
+            float speed = u_time * 0.4; 
+            float factor = fract(v_uv.x - speed);
+            vec4 color;
+            float step_val = 1.0 / 7.0;
+
+            if (factor < step_val * 1.0) {
+                color = mix(c0, c1, factor / step_val);
+            } else if (factor < step_val * 2.0) {
+                color = mix(c1, c2, (factor - step_val * 1.0) / step_val);
+            } else if (factor < step_val * 3.0) {
+                color = mix(c2, c3, (factor - step_val * 2.0) / step_val);
+            } else if (factor < step_val * 4.0) {
+                color = mix(c3, c4, (factor - step_val * 3.0) / step_val);
+            } else if (factor < step_val * 5.0) {
+                color = mix(c4, c5, (factor - step_val * 4.0) / step_val);
+            } else if (factor < step_val * 6.0) {
+                color = mix(c5, c6, (factor - step_val * 5.0) / step_val);
+            } else {
+                color = mix(c6, c7, (factor - step_val * 6.0) / step_val);
+            }
+            gl_FragColor *= color;
+        """
+    )
+
+    renpy.register_textshader(
+        "despaired_gradient",
+        variables="""
+            uniform float u_time;
+            uniform vec2 u_model_size;
+            varying vec2 v_uv;
+            attribute vec4 a_position;
+        """,
+        vertex_300="""
+            v_uv = a_position.xy / u_model_size.xy;
+        """,
+        fragment_300="""
+            vec4 c0 = vec4(0.243, 0.184, 0.196, 1.0); // #3e2f32
+            vec4 c1 = vec4(0.404, 0.275, 0.325, 1.0); // #674653
+            vec4 c2 = vec4(0.561, 0.255, 0.271, 1.0); // #8f4145
+            vec4 c3 = vec4(0.914, 0.804, 0.765, 1.0); // #e9cdc3
+            vec4 c4 = vec4(0.243, 0.184, 0.196, 1.0); 
+            vec4 c5 = vec4(0.404, 0.275, 0.325, 1.0); 
+            vec4 c6 = vec4(0.561, 0.255, 0.271, 1.0); 
+            vec4 c7 = vec4(0.914, 0.804, 0.765, 1.0); 
+
+            float speed = u_time * 0.4; 
+            float factor = fract(v_uv.x - speed);
+            vec4 color;
+            float step_val = 1.0 / 7.0;
+
+            if (factor < step_val * 1.0) {
+                color = mix(c0, c1, factor / step_val);
+            } else if (factor < step_val * 2.0) {
+                color = mix(c1, c2, (factor - step_val * 1.0) / step_val);
+            } else if (factor < step_val * 3.0) {
+                color = mix(c2, c3, (factor - step_val * 2.0) / step_val);
+            } else if (factor < step_val * 4.0) {
+                color = mix(c3, c4, (factor - step_val * 3.0) / step_val);
+            } else if (factor < step_val * 5.0) {
+                color = mix(c4, c5, (factor - step_val * 4.0) / step_val);
+            } else if (factor < step_val * 6.0) {
+                color = mix(c5, c6, (factor - step_val * 5.0) / step_val);
+            } else {
+                color = mix(c6, c7, (factor - step_val * 6.0) / step_val);
+            }
             gl_FragColor *= color;
         """
     )
