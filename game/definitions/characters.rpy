@@ -12,7 +12,7 @@ define despa = Character("despair",
     voice_tag="despair"
 )
 
-define nik = Character("nikku",
+define meat = Character("nikku",
     who_textshader="meat_gradient",
     who_color="#fff",
     image="nikku",

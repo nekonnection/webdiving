@@ -6,10 +6,7 @@ init python:
             name = os.environ.get(env_var)
             if name:
                 return name.strip()
-        return "hi" # [REVIEW]
+        return "null"
 
-##########^^^^^^^^^^^ sysname import ^^^^^^^^^^^###############
-
-# [REVIEW] defaults / variables
-default name = "hi"
+default name = "null"
 default sysname = get_device_username()

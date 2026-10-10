@@ -5,7 +5,7 @@ label intro:
     cur "first of all, i need to know your name. i should call you something, after all."
 
     label name_choose:
-    $ name = renpy.input("who are you?", default="hi")
+    $ name = renpy.input("who are you?", default="null")
 
     cur "so, [name]... i see..."
 
