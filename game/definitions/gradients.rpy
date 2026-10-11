@@ -1,3 +1,5 @@
+# [TODO] add alt cursors gradients
+
 init python:
     renpy.register_textshader(
         "rainbow_gradient",

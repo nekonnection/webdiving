@@ -1,27 +1,8 @@
-﻿## This file contains options that can be changed to customize your game.
-##
-## Lines beginning with two '#' marks are comments, and you shouldn't uncomment
-## them. Lines beginning with a single '#' mark are commented-out code, and you
-## may want to uncomment them when appropriate.
-
-
-## Basics ######################################################################
-
-## A human-readable name of the game. This is used to set the default window
-## title, and shows up in the interface and error reports.
-##
-## The _() surrounding the string marks it as eligible for translation.
+﻿## Basics ######################################################################
 
 define config.name = _("cursor webdiving!")
 
-
-## Determines if the title given above is shown on the main menu screen. Set
-## this to False to hide the title.
-
-define gui.show_name = True
-
-
-## The version of the game.
+define gui.show_name = False
 
 define config.version = "indev"
 
@@ -33,9 +14,6 @@ define gui.about = _p("""
 """)
 
 
-## A short name for the game used for executables and directories in the built
-## distribution. This must be ASCII-only, and must not contain spaces, colons,
-## or semicolons.
 
 define build.name = "webdiving"
 
@@ -130,18 +108,6 @@ default preferences.afm_time = 15
 
 
 ## Save directory ##############################################################
-##
-## Controls the platform-specific place Ren'Py will place the save files for
-## this game. The save files will be placed in:
-##
-## Windows: %APPDATA\RenPy\<config.save_directory>
-##
-## Macintosh: $HOME/Library/RenPy/<config.save_directory>
-##
-## Linux: $HOME/.renpy/<config.save_directory>
-##
-## This generally should not be changed, and if it is, should always be a
-## literal string, not an expression.
 
 define config.save_directory = "webdiving"
 
@@ -194,13 +160,6 @@ init python:
 
     build.documentation('*.html')
     build.documentation('*.txt')
-
-
-## A Google Play license key is required to perform in-app purchases. It can be
-## found in the Google Play developer console, under "Monetize" > "Monetization
-## Setup" > "Licensing".
-
-# define build.google_play_key = "..."
 
 
 ## The username and project name associated with an itch.io project, separated

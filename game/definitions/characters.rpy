@@ -5,6 +5,21 @@ define cur = Character("cursor",
     voice_tag="cursor"
 )
 
+define acur = Character("the cursed",
+    who_textshader="",
+    who_color="#fff",
+    image="altcursor",
+    voice_tag="altcursor"
+)
+
+# [TODO] name this ok
+define bcur = Character("",
+    who_textshader="",
+    who_color="#fff",
+    image="",
+    voice_tag=""
+)
+
 define despa = Character("despair",
     who_textshader="despaired_gradient",
     who_color="#fff",
