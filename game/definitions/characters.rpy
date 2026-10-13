@@ -1,30 +1,30 @@
 define cur = Character("cursor", 
     who_textshader="rainbow_gradient",
     who_color="#fff",
-    image="cursor",
-    voice_tag="cursor"
+    image="cur",
+    voice_tag="cur"
 )
 
 define acur = Character("the cursed",
-    who_textshader="",
+    who_textshader="monochrome_gradient",
     who_color="#fff",
-    image="altcursor",
-    voice_tag="altcursor"
+    image="acur",
+    voice_tag="acur"
 )
 
 # [TODO] name this ok
-define bcur = Character("",
-    who_textshader="",
+define bcur = Character("boneless",
+    who_textshader="bone_gradient",
     who_color="#fff",
-    image="",
-    voice_tag=""
+    image="bcur",
+    voice_tag="bcur"
 )
 
 define despa = Character("despair",
     who_textshader="despaired_gradient",
     who_color="#fff",
-    image="despair",
-    voice_tag="despair"
+    image="despa",
+    voice_tag="despa"
 )
 
 define meat = Character("nikku",
