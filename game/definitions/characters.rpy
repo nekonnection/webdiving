@@ -13,7 +13,7 @@ define acur = Character("the cursed",
 )
 
 # [TODO] name this ok
-define bcur = Character("boneless",
+define bcur = Character("",
     who_textshader="bone_gradient",
     who_color="#fff",
     image="bcur",
