@@ -10,3 +10,9 @@ init python:
 
 default name = "null"
 default sysname = get_device_username()
+
+default they = "they"
+default them = "them"
+default their = "their"
+default is_are = "are"
+default selves = "themselves"

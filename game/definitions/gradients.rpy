@@ -135,3 +135,93 @@ init python:
             gl_FragColor *= color;
         """
     )
+
+    renpy.register_textshader(
+        "monochrome_gradient",
+        variables="""
+            uniform float u_time;
+            uniform vec2 u_model_size;
+            varying vec2 v_uv;
+            attribute vec4 a_position;
+        """,
+        vertex_300="""
+            v_uv = a_position.xy / u_model_size.xy;
+        """,
+        fragment_300="""
+            vec4 c0 = vec4();
+            vec4 c1 = vec4();
+            vec4 c2 = vec4();
+            vec4 c3 = vec4();
+            vec4 c4 = vec4();
+            vec4 c5 = vec4();
+            vec4 c6 = vec4();
+            vec4 c7 = vec4();
+
+            float speed = u_time * 0.4;
+            float factor = fract(v_uv.x - speed);
+            vec4 color;
+            float step_val = 1.0 / 7.0;
+
+            if (factor < step_val * 1.0) {
+                color = mix(c0, c1, factor / step_val);
+            } else if (factor < step_val * 2.0) {
+                color = mix(c1, c2, (factor - step_val * 1.0) / step_val);
+            } else if (factor < step_val * 3.0) {
+                color = mix(c2, c3, (factor - step_val * 2.0) / step_val);
+            } else if (factor < step_val * 4.0) {
+                color = mix(c3, c4, (factor - step_val * 3.0) / step_val);
+            } else if (factor < step_val * 5.0) {
+                color = mix(c4, c5, (factor - step_val * 4.0) / step_val);
+            } else if (factor < step_val * 6.0) {
+                color = mix(c5, c6, (factor - step_val * 5.0) / step_val);
+            } else {
+                color = mix(c6, c7, (factor - step_val * 6.0) / step_val);
+            }
+            gl_FragColor *= color;
+        """
+    )
+
+    renpy.register_textshader(
+        "bone_gradient",
+        variables="""
+            uniform float u_time;
+            uniform vec2 u_model_size;
+            varying vec2 v_uv;
+            attribute vec4 a_position;
+        """,
+        vertex_300="""
+            v_uv = a_position.xy / u_model_size.xy;
+        """,
+        fragment_300="""
+            vec4 c0 = vec4();
+            vec4 c1 = vec4();
+            vec4 c2 = vec4();
+            vec4 c3 = vec4();
+            vec4 c4 = vec4();
+            vec4 c5 = vec4();
+            vec4 c6 = vec4();
+            vec4 c7 = vec4();
+
+            float speed = u_time * 0.4;
+            float factor = fract(v_uv.x - speed);
+            vec4 color;
+            float step_val = 1.0 / 7.0;
+
+            if (factor < step_val * 1.0) {
+                color = mix(c0, c1, factor / step_val);
+            } else if (factor < step_val * 2.0) {
+                color = mix(c1, c2, (factor - step_val * 1.0) / step_val);
+            } else if (factor < step_val * 3.0) {
+                color = mix(c2, c3, (factor - step_val * 2.0) / step_val);
+            } else if (factor < step_val * 4.0) {
+                color = mix(c3, c4, (factor - step_val * 3.0) / step_val);
+            } else if (factor < step_val * 5.0) {
+                color = mix(c4, c5, (factor - step_val * 4.0) / step_val);
+            } else if (factor < step_val * 6.0) {
+                color = mix(c5, c6, (factor - step_val * 5.0) / step_val);
+            } else {
+                color = mix(c6, c7, (factor - step_val * 6.0) / step_val);
+            }
+            gl_FragColor *= color;
+        """
+    )

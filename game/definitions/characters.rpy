@@ -33,3 +33,9 @@ define meat = Character("nikku",
     image="nikku",
     voice_tag="nikku"
 )
+
+define xxx = Character("???",
+    who_color="#fff",
+    image="who",
+    voice_tag="who"
+)

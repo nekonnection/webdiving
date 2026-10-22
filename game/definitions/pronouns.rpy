@@ -1,9 +1,3 @@
-default they = "they"
-default them = "them"
-default their = "their"
-default is_are = "are"
-default selves = "themselves"
-
 label pronouns_menu:
     menu:
         "what's your pronouns?"
