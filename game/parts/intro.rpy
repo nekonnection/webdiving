@@ -39,10 +39,12 @@ label intro:
             jump yes.local
         "No":
             cur "then why are you here?"
+            cur "seriously, you dont have a choice."
             jump friend_choice
 
     label yes.local:
     cur "good! now i have a new friend."
     cur "maybe it's time to get few more?"
+    xxx "..."
     
     jump after_intro

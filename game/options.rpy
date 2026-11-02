@@ -1,10 +1,10 @@
 ﻿## Basics ######################################################################
 
-define config.name = _("cursor webdiving!")
+define config.name = _("WEBDiVING↓")
 
 define gui.show_name = False
 
-define config.version = "indev"
+define config.version = "indev 26.11.2"
 
 
 ## Text that is placed on the game's about screen. Place the text between the
@@ -109,7 +109,7 @@ default preferences.afm_time = 15
 
 ## Save directory ##############################################################
 
-define config.save_directory = "webdiving"
+define config.save_directory = "webdiving-inba"
 
 
 ## Icon ########################################################################
