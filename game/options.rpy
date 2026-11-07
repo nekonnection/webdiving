@@ -4,7 +4,7 @@ define config.name = _("WEBDiVING↓")
 
 define gui.show_name = False
 
-define config.version = "indev 26.11.2"
+define config.version = "indev 26.11.7"
 
 
 ## Text that is placed on the game's about screen. Place the text between the
