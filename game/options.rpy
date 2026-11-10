@@ -20,10 +20,6 @@ define build.name = "webdiving"
 
 ## Sounds and music ############################################################
 
-## These three variables control, among other things, which mixers are shown
-## to the player by default. Setting one of these to False will hide the
-## appropriate mixer.
-
 define config.has_sound = True
 define config.has_music = True
 define config.has_voice = True
@@ -160,9 +156,5 @@ init python:
 
     build.documentation('*.html')
     build.documentation('*.txt')
-
-
-## The username and project name associated with an itch.io project, separated
-## by a slash.
 
 # define build.itch_project = "doominaba/???"
