@@ -12,8 +12,7 @@ define acur = Character("the cursed",
     voice_tag="acur"
 )
 
-# [TODO] name this ok
-define bcur = Character("",
+define bcur = Character("cloud",
     who_textshader="bone_gradient",
     who_color="#fff",
     image="bcur",
