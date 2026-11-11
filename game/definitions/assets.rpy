@@ -8,7 +8,7 @@ init python:
                 return name.strip()
         return "null"
 
-default name = "null"
+default name = "john webdiving"
 default sysname = get_device_username()
 
 default they = "they"
