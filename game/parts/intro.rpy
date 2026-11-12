@@ -7,17 +7,40 @@ label intro:
     label name_choose:
     $ name = renpy.input("who are you?", default=name)
 
-    if name.lower() == sysname.lower():
+    if name.lower().strip() == sysname.lower():
         cur "so, [name]... i see..."
         cur "yeah, i thought so..."
         cur "you're not really unique in names, aren't ya?"
         cur "it's okay though, i'll take that."
-    elif name.lower() == "cursor":
+
+    elif name.lower().strip() in ("cursor", "cur", "214"):
         cur "hey.. that's my name."
         cur "go choose your own..."
         cur "i'm the only cursor in this game."
         cur "haha... i'm special. go away."
         jump name_choose
+
+    elif name.lower().strip() in ("despair", "despa"):
+        cur "you're not him."
+        cur "you are not despa..."
+        cur "don't name yourself that."
+        cur "don't do it again."
+        jump name_choose
+
+    elif name.lower().strip() in ("nikku", "meatchan", "meat chan", "meat"):
+        cur "i said no."
+        cur "are you trying to make me mad?"
+        cur "purposely just ragebaiting me..."
+        cur "choose something else."
+        jump name_choose
+
+    elif name.lower().strip() in ("???", "xxx"):
+        cur "..."
+        cur "excuse me, what?"
+        cur "are we sure you are... that name?"
+        cur "you can come up with something better, i know you do."
+        jump name_choose
+
     else:
         cur "thought it would be [sysname]... haha..."
         cur "well... is it your name though?"
