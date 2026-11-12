@@ -68,7 +68,7 @@ label intro:
 
     label friend_choice:
     menu:
-        cur "[name], will you be my friend?"
+        cur "will you be my friend?"
 
         "Yes":
             jump yes.local

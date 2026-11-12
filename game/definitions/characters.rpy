@@ -38,3 +38,7 @@ define xxx = Character("???",
     image="who",
     voice_tag="who"
 )
+
+define diver = Character("[name]",
+    who_color="#fff"
+)
