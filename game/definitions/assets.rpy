@@ -10,6 +10,9 @@ init python:
 
 default name = "john webdiving"
 default sysname = get_device_username()
+default prefix = ""
+default suffix = ""
+default FUN = False
 
 default they = "they"
 default them = "them"

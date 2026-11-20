@@ -47,21 +47,31 @@ label intro:
 
     elif sysname.lower().strip() in ("ilovemizukiakiyama") or name.lower().strip() in ("seii", "seiikuro"):
         $ name = "seii"
-        $ FUN = True
+        $ prefix = "{shader=green}"
+        $ prefix = "{/shader}"
+
         cur "that's amazing seii"
-        cur "^_~"
+
+        jump FUN
 
     elif name.lower().strip() in ("ren", "dani", "perc", "percival"):
         $ name = "ren"
-        $ FUN = True
+        $ prefix = "{shader=buge}"
+        $ suffix = "{/shader}"
+
         cur "knew you'd try to come here..."
         cur "hehe... i can bless you with saying something..."
         cur "92"
 
+        jump FUN
+
     elif name.lower().strip() in ("doom", "inaba", "sanya", "013") or sysname.lower().strip() in ("doom", "sleep"):
         $ name = "doom"
+        $ prefix = "{shader=rainbow_gradient}"
+        $ suffix = "{/shader}"
         $ FUN = True
-        cur "oo makiba wa midori"
+
+        cur "oo makiba wa midori ^o^"
 
     else:
         cur happy "thought it would be [sysname]... haha..."
@@ -70,6 +80,7 @@ label intro:
         cur "is it...?"
         cur "anyways...!"
     
+    label pastFUN:
     cur thinking "now i know your name, [name]..."
     cur "soon i'll be saying people like..."
     cur realizing "hey guys! i got a nice friend! their- oh wait."

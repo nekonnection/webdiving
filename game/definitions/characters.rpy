@@ -40,5 +40,8 @@ define xxx = Character("???",
 )
 
 define diver = Character("[name]",
-    who_color="#fff"
+    who_color="#fff",
+    dynamic=True,
+    who_prefix="[prefix]",
+    who_suffix="[suffix]"
 )
