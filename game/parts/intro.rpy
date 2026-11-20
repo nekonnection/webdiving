@@ -45,6 +45,24 @@ label intro:
         cur neutral "you can come up with something better, i know you do."
         jump name_choose
 
+    elif sysname.lower().strip() in ("ilovemizukiakiyama") or name.lower().strip() in ("seii", "seiikuro"):
+        $ name = "seii"
+        $ FUN = True
+        cur "that's amazing seii"
+        cur "^_~"
+
+    elif name.lower().strip() in ("ren", "dani", "perc", "percival"):
+        $ name = "ren"
+        $ FUN = True
+        cur "knew you'd try to come here..."
+        cur "hehe... i can bless you with saying something..."
+        cur "92"
+
+    elif name.lower().strip() in ("doom", "inaba", "sanya", "013") or sysname.lower().strip() in ("doom", "sleep"):
+        $ name = "doom"
+        $ FUN = True
+        cur "oo makiba wa midori"
+
     else:
         cur happy "thought it would be [sysname]... haha..."
         cur "well... is it your name though?"
@@ -91,4 +109,4 @@ label intro:
     cur "you know.. like we dive in web as looking for people here..."
     cur looking "should we start then?"
     
-    jump after_intro
+    jump first_one
