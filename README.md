@@ -1,0 +1,39 @@
+
+![](https://64.media.tumblr.com/d9130bd559aba274a63b376f648c93ab/ce5eb32e8a062676-f9/s1280x1920/3eb6048a0c6c39f553d2e7d33656edc22d3bfd3d.pnj)
+
+# WEBDiVING↓
+
+a visual novel where you ***DiVE*** through the *WEB*, as the title says!  
+
+## CREDiTS↓
+
+| owner | [sanya mewska](https://doominaba.nekoweb.org/)|
+| --- |---|
+| coding | [sanya mewska](https://doominaba.nekoweb.org/)|
+| writing | [sanya mewska](https://doominaba.nekoweb.org/)|
+| art | [sanya mewska](https://doominaba.nekoweb.org/)|
+
+self-glazing at it's finest, i know...
+
+## TROUBLESHOOTiNG↓
+
+if you found a bug, got a script error or something else, you can:
+
+report it in [WEBDiVING↓ discord server](https://discord.gg/pF9XTbSrr6), the [troubleshoot](https://discord.com/channels/1515066685277606018/1574063241368445109) channel
+open a github issue
+
+## CONTRiBUTiNG↓
+
+if you wish to contribute, there's few ways to contact me.
+
+[WEBDiVING↓ discord server](https://discord.gg/pF9XTbSrr6)
+[telegram](https://t.me/purrsor)
+[mail](mailto:doominaba@proton.me)
+
+if you have suggestions, you can:
+
+open a github issue
+text in [WEBDiVING↓ discord server](https://discord.gg/pF9XTbSrr6)
+[mail](mailto:doominaba@proton.me) me
+
+![](https://64.media.tumblr.com/d9130bd559aba274a63b376f648c93ab/ce5eb32e8a062676-f9/s1280x1920/3eb6048a0c6c39f553d2e7d33656edc22d3bfd3d.pnj)
