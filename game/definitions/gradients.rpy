@@ -2,7 +2,7 @@
 
 init python:
     renpy.register_textshader(
-        "rainbow_gradient",
+        "rainbow",
         variables="""
             uniform float u_time;
             uniform vec2 u_model_size;
@@ -47,7 +47,7 @@ init python:
     )
 
     renpy.register_textshader(
-        "meat_gradient",
+        "meat",
         variables="""
             uniform float u_time;
             uniform vec2 u_model_size;
@@ -92,7 +92,7 @@ init python:
     )
 
     renpy.register_textshader(
-        "despaired_gradient",
+        "despaired",
         variables="""
             uniform float u_time;
             uniform vec2 u_model_size;
@@ -137,7 +137,7 @@ init python:
     )
 
     renpy.register_textshader(
-        "monochrome_gradient",
+        "monochrome",
         variables="""
             uniform float u_time;
             uniform vec2 u_model_size;
@@ -182,7 +182,7 @@ init python:
     )
 
     renpy.register_textshader(
-        "bone_gradient",
+        "bone",
         variables="""
             uniform float u_time;
             uniform vec2 u_model_size;

@@ -67,7 +67,7 @@ label intro:
 
     elif name.lower().strip() in ("doom", "inaba", "sanya", "013") or sysname.lower().strip() in ("doom", "sleep"):
         $ name = "doom"
-        $ prefix = "{shader=rainbow_gradient}"
+        $ prefix = "{shader=rainbow}"
         $ suffix = "{/shader}"
         $ FUN = True
 
@@ -102,22 +102,31 @@ label intro:
         "Yes":
             jump yes.local
         "No":
-            cur upset "oh..."
-            cur "then... why you're still here and listening to me?"
-            cur smile "i'd say its a... choice without choice... heheehehehee..."
-            cur upset "stay with me, [name]."
-            cur "i don't want to be alone again."
-            jump friend_choice
+            if FUN:
+                cur "sorry i didn't have a joke for this one"
+                jump friend_choice
+
+            else:
+                cur upset "oh..."
+                cur "then... why you're still here and listening to me?"
+                cur smile "i'd say its a... choice without choice... heheehehehee..."
+                cur upset "stay with me, [name]."
+                cur "i don't want to be alone again."
+                jump friend_choice
 
     label yes.local:
-    cur "okay, good...!"
-    cur "my first friend! hehheehehehe..."
-    cur "i'm sure it's nice to be friends with a cursor cat like me!"
-    cur thinking "hmm..."
-    cur "maybe i should get more friends... so i could spread the joy!"
-    cur happy "spread more 'FUN' to people!"
-    cur euphoric "let's call it... a diving... a WEBDiVING!"
-    cur "you know.. like we dive in web as looking for people here..."
-    cur looking "should we start then?"
+        if FUN:
+            cur "yes! yes! yes!!!"
+
+        else:
+            cur "okay, good...!"
+            cur "my first friend! hehheehehehe..."
+            cur "i'm sure it's nice to be friends with a cursor cat like me!"
+            cur thinking "hmm..."
+            cur "maybe i should get more friends... so i could spread the joy!"
+            cur happy "spread more 'FUN' to people!"
+            cur euphoric "let's call it... a diving... a WEBDiVING!"
+            cur "you know.. like we dive in web as looking for people here..."
+            cur looking "should we start then?"
     
     jump first_one
