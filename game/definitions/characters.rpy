@@ -39,6 +39,13 @@ define xxx = Character("???",
     voice_tag="who"
 )
 
+define md = Character("MAYDAY",
+    who_textshader="md"
+    who_color="#fff"
+    image="mayday"
+    voice_tag="mayday"
+)
+
 define diver = Character("[name]",
     who_color="#fff",
     dynamic=True,

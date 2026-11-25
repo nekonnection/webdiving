@@ -11,9 +11,8 @@ a visual novel where you ***DiVE*** through the *WEB*, as the title says!
 | --- |---|
 | coding | [sanya mewska](https://doominaba.nekoweb.org/)|
 | writing | [sanya mewska](https://doominaba.nekoweb.org/)|
-| art | [sanya mewska](https://doominaba.nekoweb.org/)|
-
-self-glazing at it's finest, i know...
+| art | [sanya mewska](https://doominaba.nekoweb.org/) <br/> [awaredofcats](https://toyhou.se/awaredofcats)|
+| characters | [sanya mewska](https://doominaba.nekoweb.org/) <br/> [awaredofcats](https://toyhou.se/awaredofcats) |
 
 ## TROUBLESHOOTiNG↓
 
