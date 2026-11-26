@@ -1,4 +1,4 @@
-# [TODO] add alt cursors gradients
+# [TODO] add gradients
 
 init python:
     renpy.register_textshader(

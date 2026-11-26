@@ -5,20 +5,6 @@ define cur = Character("cursor",
     voice_tag="cur"
 )
 
-define acur = Character("the cursed",
-    who_textshader="monochrome",
-    who_color="#fff",
-    image="acur",
-    voice_tag="acur"
-)
-
-define bcur = Character("cloud",
-    who_textshader="bone",
-    who_color="#fff",
-    image="bcur",
-    voice_tag="bcur"
-)
-
 define despa = Character("despair",
     who_textshader="despaired",
     who_color="#fff",
@@ -40,9 +26,9 @@ define xxx = Character("???",
 )
 
 define md = Character("MAYDAY",
-    who_textshader="md"
-    who_color="#fff"
-    image="mayday"
+    who_textshader="md",
+    who_color="#fff",
+    image="mayday",
     voice_tag="mayday"
 )
 
@@ -51,4 +37,27 @@ define diver = Character("[name]",
     dynamic=True,
     who_prefix="[prefix]",
     who_suffix="[suffix]"
+)
+
+
+### UNUSED IN LORE FOR NOW
+define acur = Character("the cursed",
+    who_textshader="monochrome",
+    who_color="#fff",
+    image="acur",
+    voice_tag="acur"
+)
+
+define bcur = Character("cloud",
+    who_textshader="bone",
+    who_color="#fff",
+    image="bcur",
+    voice_tag="bcur"
+)
+
+define dd = Character("DOOMSDAY",
+    who_textshader="dd",
+    who_color="#fff",
+    image="dd",
+    voice_tag="dd"
 )

@@ -1,10 +1,13 @@
 ﻿## Basics ######################################################################
 
 define config.name = _("WEBDiVING↓")
+define config.version = "indev 26.11.26"
+
+define build.name = "webdiving"
+define build.itch_project = "doominaba/webdiving"
 
 define gui.show_name = False
 
-define config.version = "indev 26.11.25"
 
 
 ## Text that is placed on the game's about screen. Place the text between the
@@ -13,9 +16,6 @@ define config.version = "indev 26.11.25"
 define gui.about = _p("""
 """)
 
-
-
-define build.name = "webdiving"
 
 
 ## Sounds and music ############################################################
@@ -158,5 +158,3 @@ init python:
 
     build.documentation('*.html')
     build.documentation('*.txt')
-
-# define build.itch_project = "doominaba/???"

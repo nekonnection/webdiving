@@ -7,12 +7,22 @@ a visual novel where you ***DiVE*** through the *WEB*, as the title says!
 
 ## CREDiTS↓
 
+### DEVELOPERS↓
+
 | owner | [sanya mewska](https://doominaba.nekoweb.org/)|
-| --- |---|
+| ----- |------|
 | coding | [sanya mewska](https://doominaba.nekoweb.org/)|
 | writing | [sanya mewska](https://doominaba.nekoweb.org/)|
 | art | [sanya mewska](https://doominaba.nekoweb.org/) <br/> [awaredofcats](https://toyhou.se/awaredofcats)|
 | characters | [sanya mewska](https://doominaba.nekoweb.org/) <br/> [awaredofcats](https://toyhou.se/awaredofcats) |
+
+### CHARACTERS↓
+
+| cursor / #214 | [sanya mewska](https://doominaba.nekoweb.org/) <br/> [awaredofcats](https://toyhou.se/awaredofcats) |
+| ----- | ------- |
+| despair | [sanya mewska](https://doominaba.nekoweb.org/) |
+| nikku | [sanya mewska](https://doominaba.nekoweb.org/) <br/> [awaredofcats](https://toyhou.se/awaredofcats) |
+| MAYDAY | [awaredofcats](https://toyhou.se/awaredofcats) |
 
 ## TROUBLESHOOTiNG↓
 
