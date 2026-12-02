@@ -93,26 +93,20 @@ label first_one:
         cur "do i have to wake up?"
 
         "No":
-            if FUN:
-                cur "oyasumi oyasumi"
-            else:
-                cur "what should i do then?"
-                cur "i mean yeah... it's nice to rest but..."
-                cur "my goal is find more friends..."
-                cur "i don't think there's any people..."
-                cur "won't even count you because... i'm not sure what you are."
-                cur "well... i know that you're from another world."
-                cur "right, [sysname]? ^_~"
-                cur "..."
+            cur "what should i do then?"
+            cur "i mean yeah... it's nice to rest but..."
+            cur "my goal is find more friends..."
+            cur "i don't think there's any people..."
+            cur "won't even count you because... i'm not sure what you are."
+            cur "well... i know that you're from another world."
+            cur "right, [sysname]? ^_~"
+            cur "..."
         "Yes":
-            if FUN:
-                cur "can you turn on sleep phonk back"
-            else:
-                cur "yeah, i thought so."
-                cur "not like i would listen to you anyway..."
-                cur "do you still think there's any choice for you?"
-                cur "you're so silly, [sysname]..."
-                cur "anyways...!"
+            cur "yeah, i thought so."
+            cur "not like i would listen to you anyway..."
+            cur "do you still think there's any choice for you?"
+            cur "you're so silly, [sysname]..."
+            cur "anyways...!"
 
     cur "i guess... it's time to wake up."
     cur "even though i'm still not sure if you're right."

@@ -102,23 +102,14 @@ label intro:
         "Yes":
             jump yes.local
         "No":
-            if FUN:
-                cur "sorry i didn't have a joke for this one"
-                jump friend_choice
-
-            else:
-                cur upset "oh..."
-                cur "then... why you're still here and listening to me?"
-                cur smile "i'd say its a... choice without choice... heheehehehee..."
-                cur upset "stay with me, [name]."
-                cur "i don't want to be alone again."
-                jump friend_choice
+            cur upset "oh..."
+            cur "then... why you're still here and listening to me?"
+            cur smile "i'd say its a... choice without choice... heheehehehee..."
+            cur upset "stay with me, [name]."
+            cur "i don't want to be alone again."
+            jump friend_choice
 
     label yes.local:
-        if FUN:
-            cur "yes! yes! yes!!!"
-
-        else:
             cur "okay, good...!"
             cur "my first friend! hehheehehehe..."
             cur "i'm sure it's nice to be friends with a cursor cat like me!"

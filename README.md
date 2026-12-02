@@ -3,7 +3,7 @@
 
 # WEBDiVING↓
 
-a visual novel where you ***DiVE*** through the *WEB*, as the title says!  
+a visual novel where you ***DiVE*** through the *WEB*, as the title says!  WEBDiVING↓ is INDEV, so many stuff isn't finished!
 
 ## CREDiTS↓
 
