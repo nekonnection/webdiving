@@ -1,5 +1,7 @@
 label intro:
 
+    $ discord.update(state = "meeting cursor!!")
+
     cur "psst... hey? hi??"
     cur neutral "heey! hello!"
     cur angry "do you even hear me? i've been calling you for 5 minutes already."
