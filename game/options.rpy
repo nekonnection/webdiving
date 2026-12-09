@@ -1,7 +1,7 @@
 ﻿## Basics ######################################################################
 
 define config.name = _("WEBDiVING↓")
-define config.version = "indev 26.12.08 (2)"
+define config.version = "indev 26.12.09"
 
 define build.name = "webdiving"
 define build.itch_project = "doominaba/webdiving"
