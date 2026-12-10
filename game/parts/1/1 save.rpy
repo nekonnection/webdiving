@@ -42,6 +42,22 @@ label first_one:
             cur "mm... you'll understand why later. everything comes with time, haha!"
             cur "anyways... i don't think i have anything else to say, hehe!!"
 
+        "do you have any more friends?":
+            cur "hmm, in fact, i do! a few..."
+            cur "for example, nikku! she's a doc and well... helps me sometimes..."
+            cur "especially when everything goes, haha... insane for me."
+            cur "i should make you guys meet sometime! she might look scary though, hehe..."
+            cur "..."
+            cur "to be honest she's only friend of mine right now, haha..."
+            cur "..."
+            cur "i had a best friend before too. like 6 years ago maybe? i don't keep up with time."
+            cur "oh, despair... he was like a brother to me, specifically older one."
+            cur "after some... situation he disappeared. can't find him since then..."
+            cur "we should try to find him later... haha, you give me some hope that he would come back."
+            diver "i'm sure he will"
+            cur "haha, we'll see!"
+            cur "don't think i have anything else to say about my friends."
+
         "nothing, i'm good.":
             cur "welp, alright then..."
             cur "thought you'd be a curious one."
