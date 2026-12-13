@@ -19,6 +19,13 @@ define meat = Character("nikku",
     voice_tag="nikku"
 )
 
+define kuro = Character("kuroneko",
+    who_textshader="kuroneko",
+    who_color="#fff",
+    image="kuroneko",
+    voice_tag="kuroneko"
+)
+
 define xxx = Character("???",
     who_color="#fff",
     image="who",

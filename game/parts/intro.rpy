@@ -76,22 +76,10 @@ label intro:
 
         jump name_choose
 
-    elif name.lower().strip() in ("epsilon") or sysname.lower().strip() in ("doom", "sleep"):
-        $ name = "epsilon"
-        $ prefix = "{shader=rainbow}"
-        $ suffix = "{/shader}"
-        
-        cur "do i really have to say something here..."
-        cur "it's basically talking to myself."
-        cur "i'm doing it everyday anyway so..."
-        cur "oo makiba wa midori ^o^"
-
-        jump FUN
-
     elif sysname.lower().strip() in ("ilovemizukiakiyama") or name.lower().strip() in ("seii", "seiikuro"):
-        $ name = "seii"
-        $ prefix = "{shader=green}"
-        $ prefix = "{/shader}"
+        $ name = "seiikuro"
+        $ prefix = "{shader=alien}"
+        $ suffix = "{/shader}"
 
         cur "yoo! isn't that my best friend!! hello there!!"
         cur "i'm glad you decided to visit me, haha..."
@@ -103,7 +91,7 @@ label intro:
         jump FUN
 
     elif name.lower().strip() in ("poetic", "percival"):
-        $ name = "ren"
+        $ name = "poetic"
         $ prefix = "{shader=buge}"
         $ suffix = "{/shader}"
 
@@ -131,6 +119,18 @@ label intro:
         cur "but anyways... was nice to meet you, [name]!"
         cur "i hope you'll like being my friend, haha..."
         cur "have 'FUN', as they say!!"
+
+        jump FUN
+
+    elif name.lower().strip() in ("epsilon") or sysname.lower().strip() in ("doom", "sleep"):
+        $ name = "epsilon"
+        $ prefix = "{shader=rainbow}"
+        $ suffix = "{/shader}"
+        
+        cur "do i really have to say something here..."
+        cur "it's basically talking to myself."
+        cur "i'm doing it everyday anyway so..."
+        cur "oo makiba wa midori ^o^"
 
         jump FUN
 
