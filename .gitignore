@@ -1,4 +1,5 @@
 /.vscode
+vscode_renpy_warp_*.rpe*
 
 # Directories that Ren'Py changes files in.
 /game/saves
