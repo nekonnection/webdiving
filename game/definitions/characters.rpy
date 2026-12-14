@@ -45,26 +45,3 @@ define diver = Character("[name]",
     who_prefix="[prefix]",
     who_suffix="[suffix]"
 )
-
-
-### UNUSED IN LORE FOR NOW
-define acur = Character("the cursed",
-    who_textshader="monochrome",
-    who_color="#fff",
-    image="acur",
-    voice_tag="acur"
-)
-
-define bcur = Character("cloud",
-    who_textshader="bone",
-    who_color="#fff",
-    image="bcur",
-    voice_tag="bcur"
-)
-
-define dd = Character("DOOMSDAY",
-    who_textshader="dd",
-    who_color="#fff",
-    image="dd",
-    voice_tag="dd"
-)

@@ -58,6 +58,14 @@ label first_one:
             cur "haha, we'll see!"
             cur "don't think i have anything else to say about my friends."
 
+        "where did you come from?"
+            cur "...?"
+            cur "i don't understand your question."
+            cur "i was born here and... nothing else actually. i was born in the web like a normal cursor cat."
+            cur "even if i don't remember my parents. sigh..."
+            cur "alright, this question is stupid. i have nothing to say about it."
+            cur "i... don't miss my parents. don't ask about them."
+
         "nothing, i'm good.":
             cur "welp, alright then..."
             cur "thought you'd be a curious one."

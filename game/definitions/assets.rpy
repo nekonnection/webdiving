@@ -1,3 +1,4 @@
+## os name import
 init python:
     import os
 
@@ -8,12 +9,16 @@ init python:
                 return name.strip()
         return "null"
 
-default name = "john webdiving"
-default sysname = get_device_username()
-default prefix = ""
-default suffix = ""
+# variables
 default FUN = False
 
+# character defaults
+default name = "john webdiving" # might change someday 
+default sysname = get_device_username() # for FUN reasons
+default prefix = ""
+default suffix = ""
+
+# pronouns
 default they = "they"
 default them = "them"
 default their = "their"
