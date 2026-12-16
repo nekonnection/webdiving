@@ -58,6 +58,7 @@ label first_four:
     cur "who asked to tell him that... T.T"
     cur "soo..!! we all know why i'm doing that, riiightt!"
     cur "am i right guys ^_~"
-    despa "are we fucking serious now" # no were not
+    despa "yeah... you better try more though. that's still bad."
+    cur "maybe."
 
     jump DESPAIR
