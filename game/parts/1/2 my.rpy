@@ -46,7 +46,8 @@ label first_two:
     menu:
         diver "let me think..."
 
-    # wtv wtv they yap abt shi and then lowk
+        # [TODO] add questions for nikku
+
     meat "We probably should come back. To check up."
     diver "oh, yeah... you're right. i'm sure everything is okay though..."
     meat "Let's see..."

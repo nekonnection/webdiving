@@ -19,6 +19,8 @@ label first_one:
     menu:
         cur "so... what you'd like to know?"
 
+        # [TODO] add more questions, idk
+
         "who or what are you??":
             cur "haha... good one. let me think..."
             cur "..."
@@ -77,6 +79,8 @@ label first_one:
             diver "where do you even find cursor cats?"
             cur "the web, obviously.. or they just roam in tech.. preferably computers, since you know.."
             cur "cursor.. cats. i mean i would prefer living in a computer. mmm..."
+
+            # [TODO] add wallpaper changing here =) dont forget to bring it back though...
             cur "maybe you could spare me yours? look out.."
             cur "i like your wallpapers."
             cur "don't you think it's cute? the wallpapers i mean..."
