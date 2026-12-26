@@ -58,13 +58,31 @@ label first_one:
             cur "haha, we'll see!"
             cur "don't think i have anything else to say about my friends."
 
-        "where did you come from?"
+        "where did you come from?":
             cur "...?"
             cur "i don't understand your question."
             cur "i was born here and... nothing else actually. i was born in the web like a normal cursor cat."
             cur "even if i don't remember my parents. sigh..."
             cur "alright, this question is stupid. i have nothing to say about it."
             cur "i... don't miss my parents. don't ask about them."
+
+        "how many cursor cats is there?":
+            cur "well.. i'm not really sure. i think i was the last one.. or..."
+            cur "or maybe around 500 cursor cats.. i guess so."
+            cur "someday i'll tell you something important but not... now. not yet."
+            cur "i'd tell you right now but.. i'm not ready for that being revealed."
+            cur "haha.. you know.. everyone has their secrets.."
+            cur "so.. yeah.. i guess that answers your question?"
+            diver "actually i have something else on this topic.. but yeah you're not good at hiding stuff."
+            diver "where do you even find cursor cats?"
+            cur "the web, obviously.. or they just roam in tech.. preferably computers, since you know.."
+            cur "cursor.. cats. i mean i would prefer living in a computer. mmm..."
+            cur "maybe you could spare me yours? look out.."
+            cur "i like your wallpapers."
+            cur "don't you think it's cute? the wallpapers i mean..."
+            cur "hehe.. alright, alright.. there."
+            cur "just wanted to scare you. that's all..."
+            cur "..."
 
         "nothing, i'm good.":
             cur "welp, alright then..."
