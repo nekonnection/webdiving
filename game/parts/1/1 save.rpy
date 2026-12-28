@@ -16,7 +16,10 @@ label first_one:
 
     $ discord.update(state = "questioning cursor..")
 
+label question:
     menu:
+
+        # [TODO] maybe make another line if a question was asked already
         cur "so... what you'd like to know?"
 
         # [TODO] add more questions, idk
@@ -44,6 +47,8 @@ label first_one:
             cur "mm... you'll understand why later. everything comes with time, haha!"
             cur "anyways... i don't think i have anything else to say, hehe!!"
 
+            jump question
+
         "do you have any more friends?":
             cur "hmm, in fact, i do! a few..."
             cur "for example, nikku! she's a doc and well... helps me sometimes..."
@@ -60,6 +65,8 @@ label first_one:
             cur "haha, we'll see!"
             cur "don't think i have anything else to say about my friends."
 
+            jump question
+
         "where did you come from?":
             cur "...?"
             cur "i don't understand your question."
@@ -67,6 +74,8 @@ label first_one:
             cur "even if i don't remember my parents. sigh..."
             cur "alright, this question is stupid. i have nothing to say about it."
             cur "i... don't miss my parents. don't ask about them."
+
+            jump question
 
         "how many cursor cats is there?":
             cur "well.. i'm not really sure. i think i was the last one.. or..."
@@ -98,6 +107,10 @@ label first_one:
                 cur "not like you have one anyway.."
                 cur "if you did i probably would live there, who knows..."
 
+            jump question
+
+        
+        # [TODO] change this if question was asked already
         "nothing, i'm good.":
             cur "welp, alright then..."
             cur "thought you'd be a curious one."
