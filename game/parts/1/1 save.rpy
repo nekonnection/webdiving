@@ -80,13 +80,23 @@ label first_one:
             cur "the web, obviously.. or they just roam in tech.. preferably computers, since you know.."
             cur "cursor.. cats. i mean i would prefer living in a computer. mmm..."
 
-            # [TODO] add wallpaper changing here =) dont forget to bring it back though...
-            cur "maybe you could spare me yours? look out.."
-            cur "i like your wallpapers."
-            cur "don't you think it's cute? the wallpapers i mean..."
-            cur "hehe.. alright, alright.. there."
-            cur "just wanted to scare you. that's all..."
-            cur "..."
+            if renpy.variant("pc") and not renpy.android:
+                cur "maybe you could spare me yours? look out.."
+
+                $ set_wallpaper("images/placeholder.jpg")
+
+                cur "i like your wallpapers."
+                cur "don't you think it's cute? the wallpapers i mean..."
+                cur "hehe.. alright, alright.. there."
+
+                $ restore_wallpaper()
+
+                cur "just wanted to scare you. that's all..."
+                cur "..."
+
+            else:
+                cur "not like you have one anyway.."
+                cur "if you did i probably would live there, who knows..."
 
         "nothing, i'm good.":
             cur "welp, alright then..."

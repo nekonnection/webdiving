@@ -46,6 +46,8 @@ label first_two:
     menu:
         diver "let me think..."
 
+        "um":
+            "ok"
         # [TODO] add questions for nikku
 
     meat "We probably should come back. To check up."
