@@ -2,77 +2,79 @@ label intro:
 
     $ discord.update(details = "meeting cursor!!")
 
-    cur "dude, for how long this guy have been here already??"
-    cur "did anyone even try to wake them up?? it's been like a day??"
-    cur "i guess everything is up to me. always me, cmon..."
-    cur "FINEE. i'll do it. just because i'm the hero here, haha..."
-    cur "ayy... hello dude?? are you alive??"
-    cur "..."
-    cur "heey! hello!! there you are."
-    cur "do you even hear me? i've been calling you for 5 minutes already."
-    cur "or maybe even more, i don't have clocks here. haha."
-    cur "took you long enough to wake up anyway... that's alright though."
-    cur "i sleep even more than that. especially after-"
-    cur "something that isn't your business...!"
-    cur "haha... almost spilled something important to the Big Lore!!"
-    cur "how unfortunateee!!!!!!!! okay, that's enough."
-    cur "i'm moving on again. didn't even ask your name..."
-    cur "not like i wanted to anyway. but sure, that's more for me to ask..."
-    cur "i LOOOVE asking questions. kinda. or not, who knows!"
-    cur "so tell me, what's your name?"
+    cur "hi"
+
+    # hi sv make the name unknown before this line
+    cur "welp, i'm cursor. the 214th cursor cat!! ^_~"
+    cur "we are quite too easy to notice, probably..."
+    cur "i mean obviously, since we're a rare species kinda."
+    cur "but i'm quite more special, haha... ^_~"
+    diver "are you... a guy or...?"
+    cur "oh yeah, you don't know my pronouns... he is okay."
+    cur "but i want to know other thing..."
+    cur "since i told you my name, i want you to share that too..."
+    cur "so we're equal, hehe."
+    cur "anyways... >.>"
 
     label name_choose:
     $ discord.update(state = "choosing the name..")
-    $ name = renpy.input("who are you?", default=name)
+    $ name = renpy.input(cur "who are you?", default=name)
 
     if name.lower().strip() == sysname.lower():
         $ discord.update(state = f"HELLO, {sysname.upper()}!!")
 
-        cur "i know. it was pretty obvious that you're [sysname]."
-        cur "surprising that you don't use any other names..."
-        cur "or you just used the one you usually use, who knows..."
-        cur "not like i'm capable of knowing that much, am i?"
-        cur "haha... am i?"
+        cur "OHH YEAHH, i know you!! [sysname]..."
+        cur "i remember sending you some files!!"
+        cur "you don't remember, huh?? well..."
+        cur "check your desktop?? i remember it was there."
+        cur "hehe... do you like it?"
+        cur "mm, just a gift from me!! ^_~"
 
     elif name.lower().strip() in ("cursor", "cur", "214"):
-        cur "VERYYY FUNNY JOKE, [sysname.upper()]!!"
-        cur "that's MY name. not yours."
-        cur "i'm the ONE and ONLY cursor here."
-        cur "always was and always will be."
-        cur "you understood me? yeah? good."
-        cur "so. what's your REAL name?"
+        cur "CURSOR!! THAT'S ME!!"
+        cur "hehe.. did you really think i would let you choose this name?"
+        cur "nope, [sysname]!! it's mine!! i'm the one and only cursor!!"
+        cur "maybe think a bit more about it? i'll give you a chance to choose something else."
+        cur "think VEEERRYY wisely!!"
 
         jump name_choose
 
     elif name.lower().strip() in ("despair", "despa"):
-        cur "..."
-        cur "are you SURE it's your name?"
-        cur "any other way. i... i wont let you use it."
-        cur "it's not yours. at least for me. for this game."
-        cur "and my heart... so..."
-        cur "how about you choose another name, haha."
+        cur "haha, wow..."
+        cur "i don't even know how you got that name."
+        cur "probably searched for him somewhere, mm?"
+        cur "BUUUUT...! any other way, you're not using this name."
+        cur "i'm setting rules here, am i?"
+        cur "you're turning back and choosing another name. that's it."
 
         jump name_choose
 
     elif name.lower().strip() in ("nikku", "meatchan", "meat chan", "meat"):
-        cur "such an interesting name... for you."
-        cur "but... i'm afraid that it isn't your name...!"
-        cur "haha... but guess what? i know what you're trying to do..."
-        cur "she will be here soon though. i'll think if i should tell her about this situation..."
-        cur "you know how... nikku is. you either getting spared or... haha."
-        cur "anyways! what's your REAL name, [sysname]?"
+        cur "mm, what an interesting name!!"
+        cur "almost like... unique!! haha..."
+        cur "and you're not using it. it's not yours."
+        cur "you probably know who owns it, don't you?"
+        cur "won't believe that you used it without knowing about her."
+        cur "get another name, that would be easy, hmm??"
+
+        jump name_choose
+
+    elif name.lower().strip() in ("kuroneko"):
+        cur "that's... nice. good name."
+        cur "you know the deal, hm??"
+        cur "choose another name, buddy!! ^_~"
+        cur "just be glad that i'm not telling her!!"
 
         jump name_choose
 
     elif name.lower().strip() in ("???", "xxx"):
         $ discord.update(state = "???")
 
-        cur "what the fuck. now how did you know about this one..."
-        cur "i have no words, [sysname]. that's... interesting."
-        cur "where are you getting that information from."
-        cur "i won't even tell you who's name is it but..."
-        cur "you surely know anyway... if you don't then it's not your business anyway."
-        cur "choose something else. go."
+        cur "oh? that's something new."
+        cur "but you know... i like that name a bit too much to let you use it."
+        cur "i'll save it for something better."
+        cur "choose something else, hehe..."
+        cur "think WISELY!!"
 
         jump name_choose
 
@@ -147,13 +149,31 @@ label intro:
     $ discord.update(state = f"howdy, {name}!!")
 
     cur "anyways!! nice to meet you, [name]!!"
-    cur "though i still prefer saying [sysname]..."
-    cur "hehe.. i'll try to call you that name though."
-    cur "let's try... i'm gonna practice!!"
-    cur "i would say to people something like..."
-    cur "HEY!! i got a nice friend!! their- wait."
-    cur "your pronouns... i forgot to ask, haha!"
-    cur "you might guess what's the next question now..."
+    cur "i'm sure you glad to know someone like me!!"
+
+    if name.lower().strip() !== sysname.lower(): # idk how it works dude
+        cur "even though i'm sure your name was [sysname]..."
+        cur "hmm... i'm even used to saying it. weird."
+        cur "well, don't blame me if i call you it again, haha!"
+        cur "actually... i probably should practice."
+        cur "i keep forgetting stuff so if i talk about that more..."
+        cur "probably i would remember!! who knows..."
+        cur "not like i have other options, right??"
+        cur "anyways... T.T"
+
+    else:
+        cur "hmm... that's actually my first time meeting someone like this."
+        cur "others would probably ask who are you, since..."
+        cur "you're not from here, right? so..."
+        cur "i should try to practice... um."
+        cur "introducing you, haha!!"
+        cur "i'm not really social, so... i need to. T.T"
+
+    cur "i would... say um.. something like..."
+    cur "oh guys!! that's my new friend!! [their] name is [name]..."
+    cur "hm. somehow it doesn't feel right to me."
+    cur "OHHH YEAHH! i forgot to ask you for pronouns..."
+    cur "amnesia getting really bad lately!! anyways..."
 
     $ discord.update(state = "choosing pronouns..")
 
@@ -161,55 +181,62 @@ label intro:
     label intro_pastprns:
     $ discord.update(state = "i'm glad you're my friend")
 
-    cur "here we go!! i would say something like..."
-    cur "i got a nice friend!! [their] name is [name]!!"
-    cur "i think that's good enough..."
-    cur "amazing!! aren't we nice friends, huh!??"
-    cur "surely everyone would want a friend like me!!"
-    cur "mm... i think i'm forgetting something..."
-    cur "ooohh rightt!! i didn't ask if you wanted to be one, haha..."
-    cur "sure, alright. i'll give you that choice. but think wisely."
-    cur "think REAALLLYY wisely. time goes... now."
+    cur "hmm..."
+    cur "'[their] name is [name]'..."
+    cur "alright, this sounds okay to me..."
+    cur "so... what are we doing now?"
+    cur "i keep feeling like there's more questions i forgot to ask."
+    cur "..."
+    cur "friend... you didn't tell me if you want to be one."
+    cur "WELL!! let's fix that, then!!"
+    cur "ahem...!! so, [name]..."
 
     $ discord.update(state = "will you be my friend?")
 
     label friend_choice:
     menu:
-        cur happy "will you be my friend?"
+        cur "will you be my friend?"
 
         "Yes":
             $ discord.update(state = "i knew i can rely on you.")
 
-            cur "AMAZING!!!!!! the right answer!!"
-            cur "consider yourself lucky, because you have me now!!"
-            cur "a cursor cat!! that's kinda rare here..."
-            cur "i'm like... 214th cursor cat!! for some reason they count every..."
-            cur "but that means you get an unique number!!"
-            cur "i would tell more but i'm not really talking about myself much..."
-            cur "maybe when you'll get my trust, haha!!"
+            cur "good. that's... what i expected."
+            cur "SOOO!! since you're a good friend of mine..."
+            cur "you're technically lucky!! cursor cats are... kinda rare."
+            cur "especially with all these numbers... you got a special one!!"
+            cur "214th cutest cursor cat EVER!! hehe... ^_^"
+            cur "people say that cursor cats actually bring luck, so we'll see."
 
         "No":
             $ discord.update(state = f"do you have a choice, {name}?")
 
-            cur "oh... well..."
-            cur "not like i could've stopped you from answering that."
-            cur "but... did you really think that i'll really give you a choice like this?"
-            cur "very... very interesting. and very naive!!"
-            cur "you don't have a choice. at least in this."
-            cur "so please... think about this again and pick the right answer."
+            cur "oh. didn't think that you actually will choose this one..."
+            cur "hm... probably i should've thought more about this question."
+            cur "anyways..."
+            cur "why did you think that you really have a choice, [sysname]?"
+            cur "why did you think that you can choose anything in this world?"
+            cur "you are here only because i let you. you wouldn't be here if i..."
+            cur "okay. just... pick the right option, [sysname]."
+
             jump friend_choice
 
     $ discord.update(state = "getting on adventure!")
     
-    cur "anyways... it's getting a bit boring in here."
-    cur "maybe we should... go on some ADVENTURES!!"
-    cur "since i want more friends... it might help for sure!!"
-    cur "i could spread the joy!! spread more 'FUN' to people!!"
-    cur "or we both, i suppose... if you want to."
-    cur "let's... name it!! so it would be more successful!!"
-    cur "i'd say... a diving!! a WEBDiVING!!"
-    cur "you know... like we dive in web, haha..."
-    cur "well, we should get to the web first..."
-    cur "are you ready!?? i will show you the path now."
+    cur "mm... anyways!! i'm getting a bit bored."
+    cur "yapping about this all is kinda tiring, you know..."
+    cur "maybe if there were more people!! if only..."
+    cur "we can get some right? you would help me getting them..."
+    cur "i'd ask you but.. i know that you don't really have freedom of speech here."
+    cur "so let's just start with the base first."
+    cur "we're going on adventures!! to find more people!! more friends!! ^_^"
+    cur "to spread... the joy!! spread the 'FUN'!!!!!"
+    cur "adventure... sounds too boring, don't you think??"
+    cur "i want to name it... name it something cool!!"
+    cur "i'd say... a diving!! a WEBDIVING!!"
+    cur "since i know one place where you can find A LOT of people!!"
+    cur "you probably know the web, right??"
+    cur "i'm sure you have that in your world but not... in that way we do."
+    cur "ANYWAYS!! i'll show it to you then!! you'll like it, maybe!"
+    cur "you ready!?? i'll lead the way, hehe!! ^_~"
 
     jump first_one
