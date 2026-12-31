@@ -7,6 +7,8 @@ label FUN:
             cur "who will give me da catnip"
             cur "^_~ ^_~ ^_~ ^_~"
 
+            jump FUNfirst_one
+
         "No":
             $ FUN = False
             cur "aw, lore is nice too!"

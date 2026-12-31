@@ -48,7 +48,7 @@ label first_two:
 
         "um":
             "ok"
-        # [TODO] add questions for nikku
+        # [TODO: lore] add questions for nikku
 
     meat "We probably should come back. To check up."
     diver "oh, yeah... you're right. i'm sure everything is okay though..."

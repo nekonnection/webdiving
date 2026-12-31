@@ -19,15 +19,15 @@ label first_one:
 label question:
     menu:
 
-        # [TODO] maybe make another line if a question was asked already
+        # [TODO: code] maybe make another line if a question was asked already
         cur "so... what you'd like to know?"
 
-        # [TODO] add more questions, idk
+        # [TODO: lore] add more questions, idk
 
         "who or what are you??":
             cur "haha... good one. let me think..."
             cur "..."
-            cur "well, i'm cursor! ^_~"
+            cur "well, i'm [cur]! ^_~"
             cur "a cursor cat, obviously..."
             cur "you see... being a cursor cat is rare."
             cur "usually there's just cats... not cursor ones, haha!"
@@ -110,7 +110,7 @@ label question:
             jump question
 
         
-        # [TODO] change this if question was asked already
+        # [TODO: code] change this if question was asked already
         "nothing, i'm good.":
             cur "welp, alright then..."
             cur "thought you'd be a curious one."
