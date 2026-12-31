@@ -186,6 +186,9 @@ label question:
             diver "i guess it will be a while..."
             meat "I'm not that slow."
             diver "oh... hello..."
+
+            $ nikku.name = "nikku"
+
             meat "Greetings. I'm... Nikku. Mostly a doc, but for Cursor a friend too."
             meat "Trying to save that guy and stuff... You?"
             diver "well um... i'm [name].. apparently cursor's friend..."
@@ -218,6 +221,10 @@ label question:
             diver "...?"
             meat "I can't tell you. He will if he wants to."
             meat "Just know... He might be a bit... selfless sometimes. Or the opposite."
+
+            $ nikku.name = "nikku"
+            
+            meat "I'm.. Nikku. Probably his doc..."
 
     $ discord.update(state = "heading to the hospital..")
     

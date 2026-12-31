@@ -5,6 +5,9 @@ label intro:
     cur "hi"
 
     # hi sv make the name unknown before this line
+
+    $ cursor.name = "cursor"
+    
     cur "welp, i'm cursor. the 214th cursor cat!! ^_~"
     cur "we are quite too easy to notice, probably..."
     cur "i mean obviously, since we're a rare species kinda."
@@ -18,7 +21,7 @@ label intro:
 
     label name_choose:
     $ discord.update(state = "choosing the name..")
-    $ name = renpy.input(cur "who are you?", default=name)
+    $ name = renpy.input("who are you?", default=name)
 
     if name.lower().strip() == sysname.lower():
         $ discord.update(state = f"HELLO, {sysname.upper()}!!")
@@ -42,7 +45,7 @@ label intro:
     elif name.lower().strip() in ("despair", "despa"):
         cur "haha, wow..."
         cur "i don't even know how you got that name."
-        cur "probably searched for him somewhere, mm?"
+        cur "probably searched for [despair.them] somewhere, mm?"
         cur "BUUUUT...! any other way, you're not using this name."
         cur "i'm setting rules here, am i?"
         cur "you're turning back and choosing another name. that's it."
@@ -54,7 +57,7 @@ label intro:
         cur "almost like... unique!! haha..."
         cur "and you're not using it. it's not yours."
         cur "you probably know who owns it, don't you?"
-        cur "won't believe that you used it without knowing about her."
+        cur "won't believe that you used it without knowing about [nikku.them]."
         cur "get another name, that would be easy, hmm??"
 
         jump name_choose
@@ -63,7 +66,7 @@ label intro:
         cur "that's... nice. good name."
         cur "you know the deal, hm??"
         cur "choose another name, buddy!! ^_~"
-        cur "just be glad that i'm not telling her!!"
+        cur "just be glad that i'm not telling [nikku.them]!!"
 
         jump name_choose
 
@@ -151,7 +154,7 @@ label intro:
     cur "anyways!! nice to meet you, [name]!!"
     cur "i'm sure you glad to know someone like me!!"
 
-    if name.lower().strip() !== sysname.lower(): # idk how it works dude
+    if name.lower().strip() != sysname.lower(): # idk how it works dude
         cur "even though i'm sure your name was [sysname]..."
         cur "hmm... i'm even used to saying it. weird."
         cur "well, don't blame me if i call you it again, haha!"

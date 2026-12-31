@@ -1,23 +1,32 @@
-define cur = Character("cursor", 
+define cur = Character("cursor.name", 
     who_textshader="rainbow",
     who_color="#fff",
     image="cur",
-    voice_tag="cur"
+    voice_tag="cur",
+    dynamic=True
 )
 
-define despa = Character("despair",
+default cursor = pron.Person(name="???", gender=pron.MALEGENDER)
+
+define despa = Character("despair.name",
     who_textshader="despaired",
     who_color="#fff",
     image="despa",
-    voice_tag="despa"
+    voice_tag="despa",
+    dynamic=True
 )
 
-define meat = Character("nikku",
+default despair = pron.Person(name="???", gender=pron.MALEGENDER)
+
+define meat = Character("nikku.name",
     who_textshader="meat",
     who_color="#fff",
     image="nikku",
-    voice_tag="nikku"
+    voice_tag="nikku",
+    dynamic=True
 )
+
+default nikku = pron.Person(name="???", gender=pron.FEMALEGENDER)
 
 define kuro = Character("kuroneko",
     who_textshader="kuroneko",

@@ -1,9 +1,8 @@
 define pron.MALEGENDER = _("Male")
 define pron.FEMALEGENDER = _("Female")
-# you could set these as man/woman, doesn't really matter
-define pron.MALEGENDERS = {MALEGENDER}
-define pron.FEMALEGENDERS = {FEMALEGENDER}
-# You can add more male- or female-managed genders in these sets.
+define pron.NEUTRALGENDER = _("Non-binary")
+define pron.MALEGENDERS = {pron.MALEGENDER}
+define pron.FEMALEGENDERS = {pron.FEMALEGENDER}
 
 init python in pron:
 
