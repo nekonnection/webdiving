@@ -13,7 +13,7 @@ label intro:
     cur "i mean obviously, since we're a rare species kinda."
     cur "but i'm quite more special, haha... ^_~"
     diver "are you... a guy or...?"
-    cur "oh yeah, you don't know my pronouns... he is okay."
+    cur "oh yeah, you don't know my pronouns... [cursor.they] is okay."
     cur "but i want to know other thing..."
     cur "since i told you my name, i want you to share that too..."
     cur "so we're equal, hehe."
@@ -173,7 +173,7 @@ label intro:
         cur "i'm not really social, so... i need to. T.T"
 
     cur "i would... say um.. something like..."
-    cur "oh guys!! that's my new friend!! [their] name is [name]..."
+    cur "oh guys!! that's my new friend!! [dive.their] name is [name]..."
     cur "hm. somehow it doesn't feel right to me."
     cur "OHHH YEAHH! i forgot to ask you for pronouns..."
     cur "amnesia getting really bad lately!! anyways..."
@@ -185,7 +185,7 @@ label intro:
     $ discord.update(state = "i'm glad you're my friend")
 
     cur "hmm..."
-    cur "'[their] name is [name]'..."
+    cur "'[dive.their] name is [name]'..."
     cur "alright, this sounds okay to me..."
     cur "so... what are we doing now?"
     cur "i keep feeling like there's more questions i forgot to ask."

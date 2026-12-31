@@ -54,3 +54,5 @@ define diver = Character("[name]",
     who_prefix="[prefix]",
     who_suffix="[suffix]"
 )
+
+default dive = pron.Person(name=name, gender=pron.NEUTRALGENDER)

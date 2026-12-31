@@ -2,25 +2,11 @@ label pronouns_menu:
     menu:
         "what's your pronouns?"
 
-        "they / them":
-            $ they = "they"
-            $ them = "them"
-            $ their = "their"
-            $ is_are = "are"
-            $ selves = "themselves"
-
         "he / him":
-            $ they = "he"
-            $ them = "him"
-            $ their = "his"
-            $ is_are = "is"
-            $ selves = "himself"
-
+            $ dive.gender = pron.MALEGENDER
         "she / her":
-            $ they = "she"
-            $ them = "her"
-            $ their = "her"
-            $ is_are = "is"
-            $ selves = "herself"
+            $ dive.gender = pron.FEMALEGENDER
+        "they / them":
+            $ dive.gender = None
 
     jump intro_pastprns
