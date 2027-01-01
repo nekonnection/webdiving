@@ -4,8 +4,6 @@ label intro:
 
     cur "hi"
 
-    # hi sv make the name unknown before this line
-
     $ cursor.name = "cursor"
     
     cur "welp, i'm cursor. the 214th cursor cat!! ^_~"
@@ -93,7 +91,7 @@ label intro:
         cur "or watching... or participating... you'll see which way it is."
         cur "and you'll meet despair later... i guess!"
 
-        jump FUN
+        # jump FUN
 
     elif name.lower().strip() in ("poetic", "percival"):
         $ name = "poetic"
@@ -109,7 +107,7 @@ label intro:
         cur "so... i hope you'll have fun! a lot of fun..."
         cur "i love you."
 
-        jump FUN
+        # jump FUN
 
     elif name.lower().strip() in ("awaredofcats"):
         $ name = "katie"
@@ -125,7 +123,7 @@ label intro:
         cur "i hope you'll like being my friend, haha..."
         cur "have 'FUN', as they say!!"
 
-        jump FUN
+        # jump FUN
 
     elif name.lower().strip() in ("epsilon") or sysname.lower().strip() in ("doom", "sleep"):
         $ name = "epsilon"
@@ -137,7 +135,7 @@ label intro:
         cur "i'm doing it everyday anyway so..."
         cur "oo makiba wa midori ^o^"
 
-        jump FUN
+        # jump FUN
 
     else:
         cur "interesting!! don't think i've heard that name before."
@@ -154,7 +152,7 @@ label intro:
     cur "anyways!! nice to meet you, [name]!!"
     cur "i'm sure you glad to know someone like me!!"
 
-    if name.lower().strip() != sysname.lower(): # idk how it works dude
+    if name.lower().strip() != sysname.lower():
         cur "even though i'm sure your name was [sysname]..."
         cur "hmm... i'm even used to saying it. weird."
         cur "well, don't blame me if i call you it again, haha!"
